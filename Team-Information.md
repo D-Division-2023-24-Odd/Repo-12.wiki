@@ -46,43 +46,78 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl63
-	{border-top:.5pt solid windowtext;
-	border-right:none;
-	border-bottom:.5pt solid windowtext;
-	border-left:.5pt solid windowtext;}
-.xl64
-	{border-top:none;
-	border-right:.5pt solid windowtext;
-	border-bottom:none;
-	border-left:none;}
 .xl65
-	{border-top:none;
+	{text-align:left;
+	vertical-align:top;
+	border-top:.5pt solid windowtext;
 	border-right:.5pt solid windowtext;
 	border-bottom:.5pt solid windowtext;
-	border-left:none;}
+	border-left:1.0pt solid windowtext;}
 .xl66
-	{border-top:.5pt solid windowtext;
-	border-right:.5pt solid windowtext;
-	border-bottom:.5pt solid windowtext;
-	border-left:none;}
+	{text-align:left;
+	vertical-align:top;
+	border:.5pt solid windowtext;}
 .xl67
-	{border-top:.5pt solid windowtext;
+	{text-align:left;
+	vertical-align:top;
+	border-top:.5pt solid windowtext;
 	border-right:.5pt solid windowtext;
-	border-bottom:none;
-	border-left:.5pt solid windowtext;}
+	border-bottom:1.0pt solid windowtext;
+	border-left:1.0pt solid windowtext;}
 .xl68
-	{border-top:none;
+	{text-align:left;
+	vertical-align:top;
+	border-top:.5pt solid windowtext;
 	border-right:.5pt solid windowtext;
-	border-bottom:none;
+	border-bottom:1.0pt solid windowtext;
 	border-left:.5pt solid windowtext;}
 .xl69
-	{border-top:none;
+	{font-size:12.0pt;
+	font-weight:700;
+	text-align:left;
+	vertical-align:top;
+	border-top:1.0pt solid windowtext;
+	border-right:.5pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:1.0pt solid windowtext;}
+.xl70
+	{font-size:12.0pt;
+	font-weight:700;
+	text-align:left;
+	vertical-align:top;
+	border-top:1.0pt solid windowtext;
 	border-right:.5pt solid windowtext;
 	border-bottom:.5pt solid windowtext;
 	border-left:.5pt solid windowtext;}
-.xl70
-	{border:.5pt solid windowtext;}
+.xl71
+	{font-size:12.0pt;
+	font-weight:700;
+	text-align:left;
+	vertical-align:top;
+	border-top:1.0pt solid windowtext;
+	border-right:1.0pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;}
+.xl72
+	{color:#0563C1;
+	text-decoration:underline;
+	text-underline-style:single;
+	text-align:left;
+	vertical-align:top;
+	border-top:.5pt solid windowtext;
+	border-right:1.0pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;}
+.xl73
+	{color:#0563C1;
+	text-decoration:underline;
+	text-underline-style:single;
+	text-align:left;
+	vertical-align:top;
+	border-top:.5pt solid windowtext;
+	border-right:1.0pt solid windowtext;
+	border-bottom:1.0pt solid windowtext;
+	border-left:.5pt solid windowtext;}
 -->
 </style>
 </head>
@@ -91,22 +126,22 @@ td
 
 
 
-  | sl.no | student name | roll.no | SRN.no | contact.no |  
--- | -- | -- | -- | -- | -- | --
-  |   |   |   |   |   |  
-  | 1 | Anup | 433 | 01fe23bme103 | 7411282032 |  
-  | 2 | Vishal | 448 | 01fe23bcv068 | 6364262842 |  
-  | 3 | Akash | 422 | 01fe23bme092 | 9880515624 |  
-  | 4 | Rajat | 423 | 01fe23bme093 | 7353763883 |  
-  | 5 | Shekenvee | 458 | 01fe23bcv078 | 6363738729 |  
-  |   |   |   |   |   |  
-  |   |   |   |   |   |  
-  |   |   |   |   |   |  
-  |   |   |   |   |   |  
-  |   |   |   |   |   |  
+sl.no | student name | roll.no | SRN.no | contact.no | email
+-- | -- | -- | -- | -- | --
+1 | Anup | 433 | 01fe23bme103 | 7411282032 | 01fe23bme103@kletec.ac.in
+2 | Vishal | 448 | 01fe23bcv068 | 6364262842 | 01fe23bcv068@kletech.ac.in
+3 | Akash | 422 | 01fe23bme092 | 9880515624 | 01fe23bme092@kletech.ac.in
+4 | Rajat | 423 | 01fe23bme093 | 7353763883 | 01fe23bme093@kletech.ac.in
+5 | Shekenvee | 458 | 01fe23bcv078 | 6363738729 | 01fe23bcv078@kletech.ac.in
 
 
 
 </body>
 
 </html>
+sl.no 	student name 	roll.no 	SRN.no 	contact.no	email
+1	Anup	433	01fe23bme103	7411282032	[01fe23bme103@kletec.ac.in](mailto:01fe23bme103@kletec.ac.in)
+2	Vishal	448	01fe23bcv068	6364262842	[01fe23bcv068@kletech.ac.in](mailto:01fe23bcv068@kletech.ac.in)
+3	Akash	422	01fe23bme092	9880515624	[01fe23bme092@kletech.ac.in](mailto:01fe23bme092@kletech.ac.in)
+4	Rajat	423	01fe23bme093	7353763883	[01fe23bme093@kletech.ac.in](mailto:01fe23bme093@kletech.ac.in)
+5	Shekenvee	458	01fe23bcv078	6363738729	[01fe23bcv078@kletech.ac.in](mailto:01fe23bcv078@kletech.ac.in)
