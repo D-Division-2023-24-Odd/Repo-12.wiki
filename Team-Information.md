@@ -1,4 +1,5 @@
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
 
@@ -7,9 +8,9 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <meta name=ProgId content=Excel.Sheet>
 <meta name=Generator content="Microsoft Excel 15">
 <link id=Main-File rel=Main-File
-href="file:///C:/Users/admin/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+href="file:///C:/Users/anups/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
-href="file:///C:/Users/admin/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+href="file:///C:/Users/anups/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
 <style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
@@ -46,47 +47,42 @@ td
 	white-space:nowrap;
 	mso-rotate:0;}
 .xl63
-	{border:.5pt solid windowtext;}
+	{border-top:.5pt solid windowtext;
+	border-right:none;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;}
 .xl64
-	{border-top:1.0pt solid windowtext;
+	{border-top:none;
 	border-right:.5pt solid windowtext;
-	border-bottom:.5pt solid windowtext;
-	border-left:1.0pt solid windowtext;}
+	border-bottom:none;
+	border-left:none;}
 .xl65
-	{border-top:1.0pt solid windowtext;
+	{border-top:none;
 	border-right:.5pt solid windowtext;
 	border-bottom:.5pt solid windowtext;
-	border-left:.5pt solid windowtext;}
+	border-left:none;}
 .xl66
-	{border-top:1.0pt solid windowtext;
-	border-right:1.0pt solid windowtext;
+	{border-top:.5pt solid windowtext;
+	border-right:.5pt solid windowtext;
 	border-bottom:.5pt solid windowtext;
-	border-left:.5pt solid windowtext;}
+	border-left:none;}
 .xl67
 	{border-top:.5pt solid windowtext;
 	border-right:.5pt solid windowtext;
-	border-bottom:.5pt solid windowtext;
-	border-left:1.0pt solid windowtext;}
+	border-bottom:none;
+	border-left:.5pt solid windowtext;}
 .xl68
-	{border-top:.5pt solid windowtext;
-	border-right:1.0pt solid windowtext;
-	border-bottom:.5pt solid windowtext;
+	{border-top:none;
+	border-right:.5pt solid windowtext;
+	border-bottom:none;
 	border-left:.5pt solid windowtext;}
 .xl69
-	{border-top:.5pt solid windowtext;
+	{border-top:none;
 	border-right:.5pt solid windowtext;
-	border-bottom:1.0pt solid windowtext;
-	border-left:1.0pt solid windowtext;}
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;}
 .xl70
-	{border-top:.5pt solid windowtext;
-	border-right:.5pt solid windowtext;
-	border-bottom:1.0pt solid windowtext;
-	border-left:.5pt solid windowtext;}
-.xl71
-	{border-top:.5pt solid windowtext;
-	border-right:1.0pt solid windowtext;
-	border-bottom:1.0pt solid windowtext;
-	border-left:.5pt solid windowtext;}
+	{border:.5pt solid windowtext;}
 -->
 </style>
 </head>
@@ -95,16 +91,19 @@ td
 
 
 
-sl.No | Student Name | Roll No
--- | -- | --
-  |   |  
-  |   |  
-  |   |  
-  |   |  
-  |   |  
-  |   |  
-  |   |  
-  |   |  
+  | sl.no | student name | roll.no | SRN.no | contact.no |  
+-- | -- | -- | -- | -- | -- | --
+  |   |   |   |   |   |  
+  | 1 | Anup | 433 | 01fe23bme103 | 7411282032 |  
+  | 2 | Vishal | 448 | 01fe23bcv068 | 6364262842 |  
+  | 3 | Akash | 422 | 01fe23bme092 | 9880515624 |  
+  | 4 | Rajat | 423 | 01fe23bme093 | 7353763883 |  
+  | 5 | Shekenvee | 458 | 01fe23bcv078 | 6363738729 |  
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
 
 
 
