@@ -1,10 +1,10 @@
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin> PUGH CHART
+<!--StartFragment--><google-sheets-html-origin> 
 
   |   | Allocate |   |   |  
 -- | -- | -- | -- | -- | --
-
+PUGH CHART 
 Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4
 Safety | 9 | + | ++ | - | Datum
 Ease of use | 8 | + | ++ | ++ | Datum
