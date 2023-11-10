@@ -1,1 +1,18 @@
+6.1 circuit diagram 
 ![image](https://github.com/D-Division-2023-24-Odd/Repo-12/assets/146358552/2e601ef7-0ab1-45c6-9265-a08fac4ccbee)
+
+6.2 circuit diagram
+![image](https://github.com/D-Division-2023-24-Odd/Repo-12/assets/146358552/4318f467-7781-4e79-bf16-b93f84426676)
+
+6.3 circuit diagram 
+![image](https://github.com/D-Division-2023-24-Odd/Repo-12/assets/146358552/3316f997-869b-4ea2-a12a-e566f73b7c6f)
+
+6.4 circuit diagram 
+![image](https://github.com/D-Division-2023-24-Odd/Repo-12/assets/146358552/503b18d9-a8c4-463b-88ce-e1490074e4e8)
+
+6.5 circuit diagram 
+![image](https://github.com/D-Division-2023-24-Odd/Repo-12/assets/146358552/08413c29-d4b7-42e2-ad56-b6b06141a3db)
+
+6.6 Complete circuit diagram 
+![image](https://github.com/D-Division-2023-24-Odd/Repo-12/assets/146358552/0d7f57dd-201c-455e-acb3-6dd99547a26e)
+
