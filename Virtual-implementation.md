@@ -21,3 +21,7 @@
 ![image](https://github.com/D-Division-2023-24-Odd/Repo-12/assets/146410096/6494d068-58a3-4548-a5ff-2408dd26158b)
 ![image](https://github.com/D-Division-2023-24-Odd/Repo-12/assets/146410096/8bb46a37-bfe9-4c90-a075-442b4488e7e1)
 ![image](https://github.com/D-Division-2023-24-Odd/Repo-12/assets/146410096/cae5a572-7f1a-41a4-9df7-95c7f7a0fb17)
+  
+2D Concept design
+ 
+![image](https://github.com/D-Division-2023-24-Odd/Repo-12/assets/146410096/32c4189d-9e21-4519-9a7b-c031f88960ec)
