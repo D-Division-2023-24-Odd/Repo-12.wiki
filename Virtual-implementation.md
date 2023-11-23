@@ -16,3 +16,5 @@
 6.6 Complete circuit diagram 
 ![image](https://github.com/D-Division-2023-24-Odd/Repo-12/assets/146358552/0d7f57dd-201c-455e-acb3-6dd99547a26e)
 
+2D Design
+
