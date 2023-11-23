@@ -25,3 +25,7 @@
 2D Concept design
  
 ![image](https://github.com/D-Division-2023-24-Odd/Repo-12/assets/146410096/32c4189d-9e21-4519-9a7b-c031f88960ec)
+
+Bill of Materials
+![image](https://github.com/D-Division-2023-24-Odd/Repo-12/assets/146410096/11c904e8-a8e1-4050-baff-3b2ba97c3f2a)
+
