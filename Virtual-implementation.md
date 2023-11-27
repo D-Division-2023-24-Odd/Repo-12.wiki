@@ -31,5 +31,6 @@ Bill of Materials
 
 FLOW CHART
 
-1.Moving Unit
-![image](https://github.com/D-Division-2023-24-Odd/Repo-12/assets/146410096/dde5be27-d522-4708-ba8f-e113dc1307ee)
+Moving unit
+![image](https://github.com/D-Division-2023-24-Odd/Repo-12/assets/146410096/388f8404-3a28-4c35-aada-075a424cd8bf)
+
