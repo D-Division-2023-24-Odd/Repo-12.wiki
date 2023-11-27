@@ -37,4 +37,8 @@ FLOW CHART
 2.Handling Unit
 ![image](https://github.com/D-Division-2023-24-Odd/Repo-12/assets/146410096/704aa3bb-7c06-4ba9-8827-603ae2e2f65a)
 
+3.Indication Unit
+![image](https://github.com/D-Division-2023-24-Odd/Repo-12/assets/146410096/ef56c139-d52f-4310-b366-4a79efa1fd67)
+
+
 
