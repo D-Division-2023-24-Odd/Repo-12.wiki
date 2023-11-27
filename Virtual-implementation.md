@@ -29,6 +29,10 @@
 Bill of Materials
 ![image](https://github.com/D-Division-2023-24-Odd/Repo-12/assets/146410096/11c904e8-a8e1-4050-baff-3b2ba97c3f2a)
 
+3d Modeling
+![image](https://github.com/D-Division-2023-24-Odd/Repo-12/assets/146410096/232d7ca8-b4e0-479a-af6f-596e2b52d174)
+
+
 FLOW CHART
 
 1.Moving unit
