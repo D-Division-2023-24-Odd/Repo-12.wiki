@@ -32,4 +32,4 @@ Bill of Materials
 FLOW CHART
 
 1.Moving Unit
-https://www.canva.com/design/DAF1YK49VRw/XYiJU8HzQPEqJEdz3vh9cA/view?utm_content=DAF1YK49VRw&utm_campaign=celebratory_first_publish&utm_medium=link&utm_source=editor_celebratory_first_publish
+![image](https://github.com/D-Division-2023-24-Odd/Repo-12/assets/146410096/dde5be27-d522-4708-ba8f-e113dc1307ee)
