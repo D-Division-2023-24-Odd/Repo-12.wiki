@@ -29,3 +29,7 @@
 Bill of Materials
 ![image](https://github.com/D-Division-2023-24-Odd/Repo-12/assets/146410096/11c904e8-a8e1-4050-baff-3b2ba97c3f2a)
 
+FLOW CHART
+
+1.Moving Unit
+https://www.canva.com/design/DAF1YK49VRw/XYiJU8HzQPEqJEdz3vh9cA/view?utm_content=DAF1YK49VRw&utm_campaign=celebratory_first_publish&utm_medium=link&utm_source=editor_celebratory_first_publish
