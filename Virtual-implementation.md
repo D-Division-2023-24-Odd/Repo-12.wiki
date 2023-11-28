@@ -48,5 +48,8 @@ FLOW CHART
 3.Indication Unit
 ![image](https://github.com/D-Division-2023-24-Odd/Repo-12/assets/146410096/ef56c139-d52f-4310-b366-4a79efa1fd67)
 
+SERVO MOTOR
+
+![image](https://github.com/D-Division-2023-24-Odd/Repo-12/assets/146367163/8cbcd077-0899-4385-9db5-706a6cbf9fd4)
 
 
