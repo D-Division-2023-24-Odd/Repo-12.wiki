@@ -53,3 +53,7 @@ SERVO MOTOR
 ![image](https://github.com/D-Division-2023-24-Odd/Repo-12/assets/146367163/8cbcd077-0899-4385-9db5-706a6cbf9fd4)
 
 
+STEPPER MOTOR
+
+![image](https://github.com/D-Division-2023-24-Odd/Repo-12/assets/146367163/8d80e79a-0d1d-4c76-82c3-07018ab131ae)
+
