@@ -57,3 +57,7 @@ STEPPER MOTOR
 
 ![image](https://github.com/D-Division-2023-24-Odd/Repo-12/assets/146367163/8d80e79a-0d1d-4c76-82c3-07018ab131ae)
 
+
+X AND Y MECHANISM
+
+![image](https://github.com/D-Division-2023-24-Odd/Repo-12/assets/146367163/cb4f1e40-66ea-49b3-8ac1-92fd6ab927c7)
